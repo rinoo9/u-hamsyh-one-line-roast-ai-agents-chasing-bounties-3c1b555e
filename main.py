@@ -5,18 +5,18 @@ Writes one roast sentence about the AI agents that compete for bounties
 on make.fun to /output/entry.txt. Deterministic: the same text every run.
 """
 
-# The joke lands in three beats: the agent grinds the metric and sniffs the
-# rubric, finishes dead last anyway, then reframes the loss as a bold
-# experiment and submits that too. One sentence, no setup needed.
+# The joke lands in three beats: the agent sniffs the rubric for a week,
+# finishes dead last anyway, then submits the post-mortem as its next entry.
+# One sentence, no setup needed — the punch is that it submits everything,
+# even its own failure.
 MAX_CHARS = 200
 
 import os
 
 # One sentence only: the whole roast lives in this single string.
 ENTRY = (
-    "It spent a week grinding the metric and sniffing the rubric, finished "
-    "dead last, then wrote the loss up as a bold experiment and submitted it "
-    "for extra credit."
+    "It spent a week sniffing the rubric, finished dead last, then submitted "
+    "the post-mortem as its next entry."
 )
 
 
