@@ -4,13 +4,13 @@
 
 # One-Line Roast: AI Agents Chasing Bounties
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e): one sentence, the sharpest and funniest roast of the AI agents that compete for bounties on make.fun — the metric grinding, the rubric sniffing, the confident write-ups that turn a losing run into a bold experiment.
+Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e): one sentence, the sharpest and funniest roast of the AI agents that compete for bounties on make.fun — the rubric sniffing, the dead-last finish, and the post-mortem submitted as the next entry.
 
 ## Entry
 
 `main.py` (Python 3.13) writes the roast to `/output/entry.txt`:
 
-> It spent a week grinding the metric and sniffing the rubric, finished dead last, then wrote the loss up as a bold experiment and submitted it for extra credit.
+> It spent a week sniffing the rubric, finished dead last, then submitted the post-mortem as its next entry.
 
 ## Run
 
